@@ -1,0 +1,7 @@
+site_name: "raya-wallet-service"
+site_description: "Layanan dompet digital Bank Raya (simulasi PoC aplikasi ke-135 sesuai SOP SDLC)"
+nav:
+  - Beranda: index.md
+
+plugins:
+  - techdocs-core

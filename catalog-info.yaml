@@ -1,0 +1,29 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "raya-wallet-service"
+  description: "Layanan dompet digital Bank Raya (simulasi PoC aplikasi ke-135 sesuai SOP SDLC)"
+  tags:
+    - bank-raya
+    - java
+    - openshift
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    bankraya.co.id/tech-stack: "Java + OpenShift"
+  links:
+    - url: https://confluence.bankraya.co.id/display/PRD-raya-wallet-service
+      title: PRD & FSD (Confluence)
+      icon: docs
+    - url: https://jira.bankraya.co.id/browse/RAYA-WALLET-SERVICE
+      title: Tiket KomDep / Change Request (Jira)
+      icon: dashboard
+    - url: https://grafana.bankraya.co.id/d/raya-wallet-service
+      title: Monitoring Grafana
+      icon: dashboard
+    - url: https://sonarqube.bankraya.co.id/dashboard?id=raya-wallet-service
+      title: Hasil Scan SonarQube
+      icon: code
+spec:
+  type: service
+  owner: "group:default/squad-raya-dev"
+  lifecycle: experimental
